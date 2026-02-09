@@ -1,0 +1,3 @@
+name: AutoRestartBungee
+version: '${project.version}'
+main: femboys.are.cute.autorestartbungee.AutoRestartBungee

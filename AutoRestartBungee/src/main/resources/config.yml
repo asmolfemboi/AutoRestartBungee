@@ -1,0 +1,12 @@
+# Uhrzeit im Format HH:mm (24-Stunden-Format)
+restart-time: "04:00"
+
+# Countdown-Nachrichten (Minuten vor dem Restart : Nachricht)
+# Wichtig: Größere Werte kommen zuerst → also 10 vor 5 vor 2 ...
+countdowns:
+  - "10: &6&lAchtung! &eServer startet in &c10 Minuten &eneu!"
+  - "5: &6&lAchtung! &eServer startet in &c5 Minuten &eneu!"
+  - "3: &eServer-Neustart in &c3 Minuten!"
+  - "2: &eServer-Neustart in &c2 Minuten!"
+  - "1: &c&lServer-Neustart in &41 Minute!"
+  - "0: &c&lServer wird JETZT neu gestartet!"
